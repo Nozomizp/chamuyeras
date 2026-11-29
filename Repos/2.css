@@ -1,0 +1,87 @@
+/* medio apatable para tablets */
+@media (max-width: 991px) {
+
+    .hero {
+        padding: 85px 20px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .encabezado-pagina h1 {
+        font-size: 38px;
+    }
+
+    .navbar-nav {
+        padding-top: 15px;
+    }
+
+}
+
+/* medio apatable para celulares */
+
+@media (max-width: 576px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    .hero {
+        padding: 75px 18px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-text {
+        font-size: 20px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .encabezado-pagina {
+        padding: 60px 18px;
+    }
+
+    .encabezado-pagina h1 {
+        font-size: 32px;
+    }
+
+    .encabezado-pagina p {
+        font-size: 15px;
+    }
+
+    .seccion {
+        padding-top: 40px;
+    }
+
+    .seccion h2 {
+        font-size: 25px;
+    }
+
+    .texto-seccion {
+        font-size: 15px;
+        text-align: left;
+    }
+
+    .frase {
+        font-size: 20px;
+    }
+
+    .lista-consecuencias {
+        padding: 20px 30px;
+    }
+
+    .mensaje-final {
+        padding: 25px 15px;
+    }
+
+    .footer {
+        margin-top: 40px;
+    }
+
+}
