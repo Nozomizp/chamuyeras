@@ -253,3 +253,10 @@ body {
     font-size: 12px;
     color: #BDA9E2;
 }
+
+.logo {
+    width: 65px;
+    height: 65px; 
+    object-fit: contain;
+    display: block;
+}
